@@ -1124,7 +1124,7 @@ The choice is yours:
 
 ## Implementation Phases
 
-### Phase 1: Foundation (Week 1-2) #next-action 
+### Phase 1: Foundation (Week 1-2)
 - [x] Clean up plan file inconsistencies
   - [x] Replace root-relative paths in post template snippets with relative paths (lines ~124-146 and ~1259-1317, use `../` since posts live in `posts/`)
   - [x] Replace root-relative paths in component, RSS, and comment-thread snippets (`<blog-post>`, `<post-card>`, `<post-list>`, RSS link, `comment-thread` fetch)
@@ -1136,7 +1136,8 @@ The choice is yours:
 - [ ] Add sample post summary card to index.html (recent posts) and blog.html (full list)
 - [x] Build `<site-header>` and `<site-footer>` components to eliminate HTML duplication across pages (active nav link set dynamically via `location.pathname`; absorbs `js/theme-toggle.js`)
 - [ ] Add theme persistence via `localStorage` in `site-header.js` (restore saved theme on load, save on toggle)
-- [ ] Build core components: `<post-card>`, `<post-list>`
+- [ ] Build core components: `<post-card>`, `<post-list>` #next-action
+  - [ ] Start by reviewing the parts of a post (see [Post Structure](#post-structure-html-with-meta-tags)) to confirm the structure before building
 - [ ] Create basic homepage and blog list
 - [x] styles are in-lined in sample blog post
 - [ ] research should I import fonts in css or on each page
